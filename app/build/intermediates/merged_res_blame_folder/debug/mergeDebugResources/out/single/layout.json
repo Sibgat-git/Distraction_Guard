@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.kokonoe.distractionguard.app-mergeDebugResources-57:/layout/overlay_blocking.xml",
+        "source": "com.kokonoe.distractionguard.app-main-60:/layout/overlay_blocking.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-mergeDebugResources-57:/layout/overlay_prompt.xml",
+        "source": "com.kokonoe.distractionguard.app-main-60:/layout/overlay_prompt.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-mergeDebugResources-57:/layout/overlay_timer.xml",
+        "source": "com.kokonoe.distractionguard.app-main-60:/layout/overlay_timer.xml"
+    }
+]

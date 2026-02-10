@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_background">#FF0F0F1A</color>
+    <color name="dark_card">#FF2A2A3E</color>
+    <color name="dark_surface">#FF1E1E2E</color>
+    <color name="purple_primary">#FF6C3FE0</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <string name="app_name">Distraction Guard</string>
+    <style name="Theme.DistractionGuard" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/purple_primary</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:statusBarColor">@color/dark_background</item>
+        <item name="android:navigationBarColor">@color/dark_background</item>
+    </style>
+</resources>

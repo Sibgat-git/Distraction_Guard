@@ -1,0 +1,194 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.kokonoe.distractionguard"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:5:5-78
+11-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:5:22-75
+12    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+12-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:6:5-8:47
+12-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:7:9-62
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:9:5-77
+13-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:9:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+14-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:10:5-89
+14-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:10:22-86
+15    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+15-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:11:5-81
+15-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:11:22-78
+16    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+16-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:12:5-77
+16-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:12:22-74
+17
+18    <permission
+18-->[androidx.core:core:1.15.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/04acecf774246e91b6db609079d0229a/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+19        android:name="com.kokonoe.distractionguard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+19-->[androidx.core:core:1.15.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/04acecf774246e91b6db609079d0229a/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+20        android:protectionLevel="signature" />
+20-->[androidx.core:core:1.15.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/04acecf774246e91b6db609079d0229a/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+21
+22    <uses-permission android:name="com.kokonoe.distractionguard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+22-->[androidx.core:core:1.15.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/04acecf774246e91b6db609079d0229a/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+22-->[androidx.core:core:1.15.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/04acecf774246e91b6db609079d0229a/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+23
+24    <application
+24-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:14:5-50:19
+25        android:name="com.kokonoe.distractionguard.DistractionGuardApp"
+25-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:15:9-44
+26        android:allowBackup="true"
+26-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:16:9-35
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.15.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/04acecf774246e91b6db609079d0229a/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:icon="@mipmap/ic_launcher"
+30-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:17:9-43
+31        android:label="@string/app_name"
+31-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:18:9-41
+32        android:roundIcon="@mipmap/ic_launcher_round"
+32-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:19:9-54
+33        android:supportsRtl="true"
+33-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:20:9-35
+34        android:theme="@style/Theme.DistractionGuard" >
+34-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:21:9-54
+35        <activity
+35-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:23:9-31:20
+36            android:name="com.kokonoe.distractionguard.ui.MainActivity"
+36-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:24:13-44
+37            android:exported="true"
+37-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:25:13-36
+38            android:theme="@style/Theme.DistractionGuard" >
+38-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:26:13-58
+39            <intent-filter>
+39-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:27:13-30:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:28:17-69
+40-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:28:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:29:17-77
+42-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:29:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <service
+46-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:33:9-40:19
+47            android:name="com.kokonoe.distractionguard.service.MonitorService"
+47-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:34:13-51
+48            android:exported="false"
+48-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:35:13-37
+49            android:foregroundServiceType="specialUse" >
+49-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:36:13-55
+50            <property
+50-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:37:13-39:134
+51                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+51-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:38:17-76
+52                android:value="Monitors foreground app to help users manage screen time by showing self-set time limit reminders." />
+52-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:39:17-131
+53        </service>
+54
+55        <receiver
+55-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:42:9-48:20
+56            android:name="com.kokonoe.distractionguard.service.BootReceiver"
+56-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:43:13-49
+57            android:exported="true" >
+57-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:44:13-36
+58            <intent-filter>
+58-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:45:13-47:29
+59                <action android:name="android.intent.action.BOOT_COMPLETED" />
+59-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:46:17-79
+59-->/home/kokonoe/Desktop/distraction_managementapp/app/src/main/AndroidManifest.xml:46:25-76
+60            </intent-filter>
+61        </receiver>
+62
+63        <provider
+63-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+64            android:name="androidx.startup.InitializationProvider"
+64-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+65            android:authorities="com.kokonoe.distractionguard.androidx-startup"
+65-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+66            android:exported="false" >
+66-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+67            <meta-data
+67-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+68-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+69                android:value="androidx.startup" />
+69-->[androidx.emoji2:emoji2:1.3.0] /home/kokonoe/.gradle/caches/8.11.1/transforms/eabdaf1cfaf0d94d3409bc63552fed64/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/kokonoe/.gradle/caches/8.11.1/transforms/e686e819f1319f068df2b5f933709563/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+71-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/kokonoe/.gradle/caches/8.11.1/transforms/e686e819f1319f068df2b5f933709563/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+72                android:value="androidx.startup" />
+72-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/kokonoe/.gradle/caches/8.11.1/transforms/e686e819f1319f068df2b5f933709563/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+75                android:value="androidx.startup" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+76        </provider>
+77
+78        <activity
+78-->[androidx.compose.ui:ui-tooling-android:1.7.6] /home/kokonoe/.gradle/caches/8.11.1/transforms/87b5667da64bfa9ba95d4b3e71a46393/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+79            android:name="androidx.compose.ui.tooling.PreviewActivity"
+79-->[androidx.compose.ui:ui-tooling-android:1.7.6] /home/kokonoe/.gradle/caches/8.11.1/transforms/87b5667da64bfa9ba95d4b3e71a46393/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+80            android:exported="true" />
+80-->[androidx.compose.ui:ui-tooling-android:1.7.6] /home/kokonoe/.gradle/caches/8.11.1/transforms/87b5667da64bfa9ba95d4b3e71a46393/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+81
+82        <service
+82-->[androidx.room:room-runtime:2.6.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/d3c32033fbb56319404b8dce2712bc06/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+83            android:name="androidx.room.MultiInstanceInvalidationService"
+83-->[androidx.room:room-runtime:2.6.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/d3c32033fbb56319404b8dce2712bc06/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+84            android:directBootAware="true"
+84-->[androidx.room:room-runtime:2.6.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/d3c32033fbb56319404b8dce2712bc06/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+85            android:exported="false" />
+85-->[androidx.room:room-runtime:2.6.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/d3c32033fbb56319404b8dce2712bc06/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+86
+87        <receiver
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+88            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+89            android:directBootAware="false"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+90            android:enabled="true"
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+91            android:exported="true"
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+92            android:permission="android.permission.DUMP" >
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+94                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+97                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+100                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+101            </intent-filter>
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+103                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/kokonoe/.gradle/caches/8.11.1/transforms/6f05e7f2089f69fc3bfc5507f7ec9fee/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+104            </intent-filter>
+105        </receiver>
+106    </application>
+107
+108</manifest>

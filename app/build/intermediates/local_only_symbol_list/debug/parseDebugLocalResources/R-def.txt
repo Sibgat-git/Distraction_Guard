@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color dark_background
+color dark_card
+color dark_surface
+color purple_primary
+color white
+color white_50
+color white_70
+dimen card_corner_radius
+dimen card_padding
+dimen screen_padding
+drawable button_primary_bg
+drawable edittext_bg
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_notification
+drawable rounded_card_bg
+drawable timer_badge_bg
+id confirmButton
+id minutesPicker
+id okButton
+id reasonEditText
+id timerText
+id titleText
+layout overlay_blocking
+layout overlay_prompt
+layout overlay_timer
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.DistractionGuard

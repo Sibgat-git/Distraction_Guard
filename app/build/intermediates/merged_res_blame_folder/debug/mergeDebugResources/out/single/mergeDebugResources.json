@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_edittext_bg.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/edittext_bg.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_button_primary_bg.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/button_primary_bg.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_timer_badge_bg.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/timer_badge_bg.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_rounded_card_bg.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/rounded_card_bg.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/layout_overlay_timer.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/layout/overlay_timer.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_ic_notification.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/layout_overlay_blocking.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/layout/overlay_blocking.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/layout_overlay_prompt.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/layout/overlay_prompt.xml"
+    },
+    {
+        "merged": "com.kokonoe.distractionguard.app-debug-58:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.kokonoe.distractionguard.app-main-60:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]
